@@ -20,7 +20,7 @@ cask "real" do
 
   app "Real.app"
 
-  # Agent logins made for a Space (~/.claude-accounts, ~/.codex-accounts) are left alone: they are the user's accounts.
+  # The agent logins made for a Space (~/.claude-accounts, ~/.codex-accounts) stay: they are the user's accounts
   zap trash: [
     "~/.config/orbit",
     "~/Library/Caches/local.orbit.app",
