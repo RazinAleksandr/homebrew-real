@@ -2,8 +2,7 @@ cask "real" do
   version "0.7.0"
   sha256 "8caaf2262b690157749f55ddf48e9658063cf5ffaa925f7c5cfa6b668f8bce11"
 
-  url "https://github.com/RazinAleksandr/real-app/releases/download/v#{version}/Real.dmg",
-      verified: "github.com/RazinAleksandr/real-app/"
+  url "https://github.com/RazinAleksandr/real-app/releases/download/v#{version}/Real.dmg"
   name "Real"
   name "Real: Agent Spaces"
   desc "Run many Claude Code and Codex sessions in Spaces with a live map"
