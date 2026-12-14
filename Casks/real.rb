@@ -1,6 +1,6 @@
 cask "real" do
-  version "0.8.0"
-  sha256 "08deacec3576b008c7a49ad024e4b452ba592634ceed09657d13e796fcb9f9eb"
+  version "0.9.0"
+  sha256 "d0088d39132074099cbed1a56251a081db57916591e2492fa258923a84ca29f7"
 
   url "https://github.com/RazinAleksandr/real-app/releases/download/v#{version}/Real.dmg"
   name "Real"
